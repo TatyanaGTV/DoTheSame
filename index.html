@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Игра</title>
+</head>
+<body >
+   <!--  <div class="bodyTitle" id="title">
+        <div class="buttonDiv">
+        <button class="buttton title" onclick="openGame()">Играть</button>
+    </div>
+    </div>
+     -->
+ <div id="gameOverScreen" class="hidden">
+    <div class="game-over-content">
+        <h1>🎉 Колода закончилась</h1>
+        <button>
+            <a href="index.html">Выход</a></button>
+    </div>
+</div>
+
+<audio id="endSound" src="sounds/end.mp3"></audio>
+
+<div class="dropdown">
+    <button class="dropdown-btn" onclick="toggleMenu()">
+        Меню ▼
+    </button>
+
+    <div id="dropdownContent" class="dropdown-content">
+        <a href="rules.html">Правила игры</a>
+        <li onclick="restartGame()">Новая игра</li>
+        <li onclick="toFinishGame()">Выход</li>
+    </div>
+</div>
+
+<div class="players_info">
+             <div class="for_player_1">
+           <input type="text" placeholder="Игрок 1" class="input" id="pl_1"></input>
+            <button class="button" onclick="getScoresToPlayerFirst ()">Ход</button>
+            <div class="score">
+                Очков
+                <span id="score_for_1">0</span>
+            </div>
+        </div>
+        <div class="for_player_2">
+            <input type="text" placeholder="Игрок 2" class="input" id="pl_2"></input>
+             <button class="button" onclick="getScoresToPlayerSecond ()">Ход</button>
+             <div class="score">
+                 Очков
+                 <span id="score_for_2">0</span>
+             </div>
+         </div>
+        </div>
+<div class="conteiner" id="gameContent">
+ <div class="timer-btn" onclick="stopTime ()"> 
+<div class="taimer">
+    <img src="images/alarm.png" alt="Alarm">
+    <p id="time">00</p> 
+</div>
+   </div>
+
+   <div class="btn">
+       <div class="images" onclick="startGame ()" id="alarm">
+    <img class="card" src="images/1.jpg" alt="Image">
+    </div>
+    </div>
+
+
+
+<footer class="footer">
+    <div class="rights">Все права защищены</div>
+</footer>
+</div>
+<div class="popup-container" id="popup">
+        <div class="popup">
+         <p>  Игра закончилась!</p>  
+         <p> 
+            <span id="name"></span></p>
+            <div>
+                <button class="small_button" onclick="closePopup()">
+                    <img src="images/icons8-50.png" alt="">
+                </button>
+            </div>
+        </div>
+    </div>
+
+  
+<script src="game.js"></script>
+</body>
+</html>
